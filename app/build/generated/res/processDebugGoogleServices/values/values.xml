@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gcm_defaultSenderId" translatable="false">695387019060</string>
+    <string name="google_api_key" translatable="false">AIzaSyDvr-FajMNrX78rLuttdVfZv7Styxh-8LE</string>
+    <string name="google_app_id" translatable="false">1:695387019060:android:2967a119fb541146b5f761</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyDvr-FajMNrX78rLuttdVfZv7Styxh-8LE</string>
+    <string name="google_storage_bucket" translatable="false">grameen-light-genai.firebasestorage.app</string>
+    <string name="project_id" translatable="false">grameen-light-genai</string>
+</resources>

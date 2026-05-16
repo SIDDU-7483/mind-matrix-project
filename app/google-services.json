@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "695387019060",
+    "project_id": "grameen-light-genai",
+    "storage_bucket": "grameen-light-genai.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:695387019060:android:2967a119fb541146b5f761",
+        "android_client_info": {
+          "package_name": "com.grameenlight"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDvr-FajMNrX78rLuttdVfZv7Styxh-8LE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
